@@ -1,10 +1,3 @@
-Step 7: Verify the file exists
-ls
-Output:
-build.yml
-Step 8: Open build.yml using nano
-nano build.yml
-Paste the following workflow:
 name: Node.js CI Pipeline
 on:
 push:
